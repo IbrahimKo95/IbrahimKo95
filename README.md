@@ -28,5 +28,5 @@
 ## Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,rust,php,nextjs,vue,nodejs,laravel,postgres,mysql,docker,cloudflare&perline=11" alt="TypeScript, Rust, PHP, Next.js, Vue, Node.js, Laravel, PostgreSQL, MySQL, Docker, Cloudflare" />
+  <img src="https://skillicons.dev/icons?i=ts,rust,php,nextjs,vue,nodejs,laravel,postgres,mysql,docker,cloudflare&perline=11" alt="TypeScript, Rust, PHP, Next.js, Vue, Node.js, Laravel, PostgreSQL, MySQL, Docker, Cloudflare" /><img src="https://raw.githubusercontent.com/IbrahimKo95/IbrahimKo95/main/assets/claude.svg" height="48" alt="Claude" />
 </p>
