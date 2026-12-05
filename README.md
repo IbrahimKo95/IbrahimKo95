@@ -28,5 +28,5 @@
 ## Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,rust,php,python,react,nextjs,vue,tailwind,nodejs,laravel,symfony,postgres,mysql,docker,cloudflare&perline=15" alt="TypeScript, Rust, PHP, Python, React, Next.js, Vue, Tailwind CSS, Node.js, Laravel, Symfony, PostgreSQL, MySQL, Docker, Cloudflare" />
+  <img src="https://skillicons.dev/icons?i=ts,rust,php,nextjs,vue,nodejs,laravel,postgres,mysql,docker,cloudflare&perline=11" alt="TypeScript, Rust, PHP, Next.js, Vue, Node.js, Laravel, PostgreSQL, MySQL, Docker, Cloudflare" />
 </p>
